@@ -1,10 +1,22 @@
 # 🛍️ IKEA E-Commerce Customer RFM Analytics & Segmentation
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/PROJECT-CUSTOMER%20ANALYTICS-0051BA?style=for-the-badge](https://img.shields.io/badge/PROJECT-CUSTOMER%20ANALYTICS-0051BA?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/DOMAIN-E--COMMERCE-FFD500?style=for-the-badge&logoColor=black](https://img.shields.io/badge/DOMAIN-E--COMMERCE-FFD500?style=for-the-badge\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/STATUS-COMPLETED-2E8B57?style=for-the-badge](https://img.shields.io/badge/STATUS-COMPLETED-2E8B57?style=for-the-badge)" />
-\</p>
+\<!-- ====================================================== -->
+
+\<!-- 📸 IMAGE 1: PROJECT BANNER -->
+
+\<!-- Create a folder named "images" in your repository root. -->
+
+\<!-- Add your project banner image inside that folder. -->
+
+\<!-- Recommended filename: project_banner.png -->
+
+\<!-- Recommended size: 1200 x 300 pixels -->
+
+\<!-- ====================================================== -->
+
+\<p align="center">   \<img src="images/project_banner.png" width="100%" alt="IKEA E-Commerce Customer Analytics Project Banner"/> \</p>
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/PROJECT-CUSTOMER%20ANALYTICS-0051BA?style=for-the-badge](https://img.shields.io/badge/PROJECT-CUSTOMER%20ANALYTICS-0051BA?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/DOMAIN-E--COMMERCE-FFD500?style=for-the-badge](https://img.shields.io/badge/DOMAIN-E--COMMERCE-FFD500?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/STATUS-COMPLETED-2E8B57?style=for-the-badge](https://img.shields.io/badge/STATUS-COMPLETED-2E8B57?style=for-the-badge)"/> \</p>
 
 \<p align="center">
 &#x20; \<b>An End-to-End Data Analytics Project | Excel • MySQL • Python • Power BI\</b>
@@ -20,17 +32,15 @@
 
 The **IKEA E-Commerce Customer RFM Analytics & Segmentation** project is an end-to-end data analytics project designed to understand customer purchasing behavior, evaluate customer value, and identify different customer segments using historical e-commerce transaction data.
 
-The project focuses on applying **RFM (Recency, Frequency, and Monetary) Analysis**, a customer segmentation technique that helps businesses understand how recently customers purchased, how frequently they purchase, and how much they spend.
+The project applies **RFM (Recency, Frequency, and Monetary) Analysis**, a customer segmentation technique that helps businesses understand how recently customers purchased, how frequently they purchase, and how much they spend.
 
-Using a combination of Microsoft Excel, MySQL, Python, Canva, and Power BI, raw transactional datasets were collected, integrated, cleaned, analyzed, and transformed into actionable business intelligence.
+Using Microsoft Excel, MySQL, Python, Canva, and Power BI, raw transactional datasets were collected, integrated, cleaned, analyzed, and transformed into actionable business intelligence.
 
 The final outcome is an interactive Power BI dashboard consisting of three major analytical sections:
 
 - **Business Overview:** Analyzes overall business performance, revenue trends, and customer distribution.
 - **Customer Analysis:** Evaluates customer distribution, segment-wise customer contribution, and customer churn.
 - **RFM Analysis:** Presents RFM scores, customer segmentation, average customer value, and churn trends.
-
-The project demonstrates a complete data analytics workflow, from raw data preparation to customer-level analysis and business reporting.
 
 ---
 
@@ -63,9 +73,9 @@ The project demonstrates a complete data analytics workflow, from raw data prepa
 | Power BI        | KPI cards, charts, visualizations, and interactive dashboards                          |
 | GitHub          | Project documentation, repository management, and version control                      |
 
-### Technology Badges
+### Technology Stack
 
-\<p> \<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge\&logo=canva\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" /> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</p>
+\<p> \<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge\&logo=canva\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)"/> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</p>
 
 ---
 
@@ -87,9 +97,9 @@ flowchart TD
     J --> K["Customer Segmentation"]
     K --> L["Final Analytical Dataset"]
     L --> M["Power BI"]
-    M --> N["Business Overview Dashboard"]
-    M --> O["Customer Analysis Dashboard"]
-    M --> P["RFM Analysis Dashboard"]
+    M --> N["Business Overview"]
+    M --> O["Customer Analysis"]
+    M --> P["RFM Analysis"]
     N --> Q["Business Insights"]
     O --> Q
     P --> Q
@@ -174,6 +184,18 @@ The cleaned data was stored in a new table named `RetailCleaned`.
 
 `CREATE DATABASE`, `CREATE TABLE`, `LOAD DATA INFILE`, `UNION ALL`, `CASE`, `REGEXP`, `STR_TO_DATE()`, `CAST()`, `DECIMAL`, `CTE`, `ROW_NUMBER()`, `REPLACE()`, `DATE_FORMAT()`, and `INTO OUTFILE`.
 
+\<!-- 📸 OPTIONAL SCREENSHOT: MySQL DATA CLEANING -->
+
+\<!-- If you want to demonstrate your SQL work, add a screenshot showing -->
+
+\<!-- the combined table, duplicate removal, or cleaned table results. -->
+
+\<!-- Save it as: images/mysql_data_cleaning.png -->
+
+\<!-- Display it by uncommenting the following line: -->
+
+\<!-- ![MySQL Data Cleaning]\(images/mysql_data_cleaning.png) -->
+
 ### 3. RFM Analytics & Customer Segmentation – Python
 
 Python was used to perform customer-level analysis and develop the RFM segmentation model.
@@ -198,21 +220,15 @@ RFM stands for Recency, Frequency, and Monetary.
 
 **Recency:**
 
-Calculated by subtracting the customer's most recent purchase date from a fixed snapshot date.
-
 `Recency = Snapshot Date - Last Purchase Date`
 
 Snapshot date used: `2011-12-10`
 
 **Frequency:**
 
-Calculated by counting the number of unique invoices associated with each customer.
-
 `Frequency = Unique Invoice Count`
 
 **Monetary:**
-
-Calculated by multiplying transaction quantity by product price and summing the total purchase value for each customer.
 
 `Monetary = SUM(Quantity × Price)`
 
@@ -223,8 +239,6 @@ Customers were assigned scores from 1 to 5 using `pandas.qcut()`.
 - Recency: Lower recency values receive higher scores.
 - Frequency: Higher purchase frequency receives higher scores.
 - Monetary: Higher monetary values receive higher scores.
-
-The three individual scores were used to evaluate customer purchasing behavior.
 
 #### Customer Segmentation Logic
 
@@ -239,7 +253,7 @@ Based on the calculated RFM scores, customers were classified into six behaviora
 | 🔔 Needs Attention | R = 3, F ≤ 2          | Customers requiring additional engagement                 |
 | 💤 Lost            | Remaining customers   | Customers who do not satisfy the other segment conditions |
 
-*Note: These are the actual rule-based conditions implemented in the Python segmentation function. Monetary score is explicitly used in the Champions condition.*
+*Note: These are the rule-based conditions implemented in the Python segmentation function. Monetary score is explicitly used in the Champions condition.*
 
 #### Customer Churn Identification
 
@@ -253,13 +267,21 @@ Customers whose last purchase was more than 90 days before the snapshot date wer
 
 #### Final Dataset Preparation
 
-After completing the RFM analysis:
-
-- Customer-level RFM metrics were merged with transaction-level data.
+- Merged customer-level RFM metrics with transaction-level data.
 - Created an `InvoiceMonth` column for time-based analysis.
 - Calculated transaction-level `Revenue`.
 - Added customer segments and churn indicators.
 - Exported the final analytical dataset into CSV format for Power BI.
+
+\<!-- 📸 OPTIONAL SCREENSHOT: PYTHON RFM ANALYSIS -->
+
+\<!-- Add a screenshot of your Python notebook or segmentation output here. -->
+
+\<!-- Save it as: images/python_rfm_analysis.png -->
+
+\<!-- Display it by uncommenting the following line: -->
+
+\<!-- ![Python RFM Analysis]\(images/python_rfm_analysis.png) -->
 
 ---
 
@@ -293,9 +315,31 @@ Provides a comprehensive overview of overall business performance.
 - Yearly Revenue Trends.
 - Customer and revenue performance overview.
 
-**Dashboard Preview:**
+\<!-- ====================================================== -->
 
+\<!-- 📸 SCREENSHOT 1: BUSINESS OVERVIEW DASHBOARD -->
 
+\<!-- Source: Your uploaded Power BI PDF, PAGE 2. -->
+
+\<!-- Export page 2 as a PNG image. -->
+
+\<!-- Create an "images" folder in your GitHub repository root. -->
+
+\<!-- Upload the image with this exact filename: -->
+
+\<!-- business_overview\.png -->
+
+\<!-- Final path: images/business_overview\.png -->
+
+\<!-- ====================================================== -->
+
+\<p align="center">
+&#x20; \<img src="images/business_overview\.png" width="100%" alt="IKEA Business Overview Power BI Dashboard"/>
+\</p>
+
+\<p align="center">
+&#x20; \<i>Figure 1: Business Overview Dashboard – Revenue and Business Performance\</i>
+\</p>
 
 ### 👥 2. Customer Analysis Dashboard
 
@@ -322,9 +366,29 @@ Focuses on customer distribution, customer behavior, and churn analysis.
 | Lost            |             353 |
 | **Total**       |       **5,882** |
 
-**Dashboard Preview:**
+\<!-- ====================================================== -->
 
+\<!-- 📸 SCREENSHOT 2: CUSTOMER ANALYSIS DASHBOARD -->
 
+\<!-- Source: Your uploaded Power BI PDF, PAGE 3. -->
+
+\<!-- Export page 3 as a PNG image. -->
+
+\<!-- Upload it inside the "images" folder. -->
+
+\<!-- Filename: customer_analysis.png -->
+
+\<!-- Final path: images/customer_analysis.png -->
+
+\<!-- ====================================================== -->
+
+\<p align="center">
+&#x20; \<img src="images/customer_analysis.png" width="100%" alt="IKEA Customer Analysis Power BI Dashboard"/>
+\</p>
+
+\<p align="center">
+&#x20; \<i>Figure 2: Customer Analysis Dashboard – Customer Distribution and Retention\</i>
+\</p>
 
 ### 📈 3. RFM Analysis Dashboard
 
@@ -341,9 +405,29 @@ Provides detailed insights into customer RFM scores, segment-wise customer value
 - Quarterly Churn Trends.
 - Yearly Churn Trends.
 
-**Dashboard Preview:**
+\<!-- ====================================================== -->
 
+\<!-- 📸 SCREENSHOT 3: RFM ANALYSIS DASHBOARD -->
 
+\<!-- Source: Your uploaded Power BI PDF, PAGE 4. -->
+
+\<!-- Export page 4 as a PNG image. -->
+
+\<!-- Upload it inside the "images" folder. -->
+
+\<!-- Filename: rfm_analysis.png -->
+
+\<!-- Final path: images/rfm_analysis.png -->
+
+\<!-- ====================================================== -->
+
+\<p align="center">
+&#x20; \<img src="images/rfm_analysis.png" width="100%" alt="IKEA RFM Analysis Power BI Dashboard"/>
+\</p>
+
+\<p align="center">
+&#x20; \<i>Figure 3: RFM Analysis Dashboard – Customer Scores and Segment-wise Value\</i>
+\</p>
 
 ### Interactive Dashboard Features
 
@@ -358,6 +442,11 @@ The Power BI report includes interactive slicers and navigation features.
 - IsChurned.
 
 Users can filter the report to explore business performance and customer behavior across different dimensions.
+
+### 📥 Explore the Power BI Report
+
+- [View Dashboard PDF](ecommerce%20analysis%20Dashboard.pdf)
+- [Download Power BI File (.pbix)](ecommerce%20analysis%20Dashboard.pbix)
 
 ---
 
@@ -404,43 +493,37 @@ At Risk and Needs Attention segments provide opportunities for targeted promotio
 
 ## 📁 GitHub Repository Structure
 
-The recommended repository organization is:
+The project files are organized in the following repository structure:
 
 ```text
-IKEA-Ecommerce-Customer-RFM-Analytics/
+IKEA-Ecommerce-Customer-Analytics-and-RFM-Segmentation/
 │
-├── Dataset/
-│   ├── Original_Dataset/
-│   └── Cleaned_Dataset/
+├── Code/
+│   ├── SQL Scripts
+│   └── Python RFM Segmentation Code
 │
-├── Excel/
-│   └── Data_Exploration.xlsx
+├── IKEA Gifting Dataset/
+│   ├── Original Datasets
+│   └── Processed / Cleaned Datasets
 │
-├── MySQL/
-│   ├── 01_create_table_and_load_data.sql
-│   ├── 02_invoiceDate_format_checking.sql
-│   ├── 03_table_combined_and_data_type_change.sql
-│   ├── 04_combined_table_data_analysis.sql
-│   ├── 05_table_cleaning.sql
-│   └── 06_exporting_retailcleaned_data.sql
+├── ecommerce analysis Dashboard.pbix
 │
-├── Python/
-│   └── RFM_Segmentation.py
+├── ecommerce analysis Dashboard.pdf
 │
-├── PowerBI/
-│   ├── ecommerce_analysis_Dashboard.pbix
-│   └── ecommerce_analysis_Dashboard.pdf
+├── images/                         # 📸 ADD THIS FOLDER
+│   ├── project_banner.png          # Project banner
+│   ├── business_overview.png       # Dashboard screenshot - Page 2
+│   ├── customer_analysis.png       # Dashboard screenshot - Page 3
+│   ├── rfm_analysis.png            # Dashboard screenshot - Page 4
+│   ├── mysql_data_cleaning.png     # Optional SQL screenshot
+│   └── python_rfm_analysis.png     # Optional Python screenshot
 │
-├── images/
-│   ├── project_banner.png
-│   ├── business_overview.png
-│   ├── customer_analysis.png
-│   └── rfm_analysis.png
+├── .gitattributes
 │
 └── README.md
 ```
 
-*The folder structure is a suggested organization. Rename files and folders to match the actual names used in your repository.*
+*Note: The `images/` folder is an additional folder to create for your README screenshots. The Code and dataset folders represent your existing repository organization.*
 
 ---
 
@@ -488,10 +571,10 @@ Interested in transforming raw data into meaningful business insights through da
 
 \<p>
 \<a href="[https://github.com/Arunabha-Gain](https://github.com/Arunabha-Gain)">
-\<img src="[https://img.shields.io/badge/GitHub-Arunabha--Gain-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Arunabha--Gain-181717?style=for-the-badge\&logo=github)" />
+\<img src="[https://img.shields.io/badge/GitHub-Arunabha--Gain-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Arunabha--Gain-181717?style=for-the-badge\&logo=github)"/>
 \</a>
 \<a href="[https://linkedin.com/in/arunabha-gain](https://linkedin.com/in/arunabha-gain)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)"/>
 \</a>
 \</p>
 
@@ -505,6 +588,6 @@ Your feedback and suggestions are always welcome!
 
 \<p align="center">
 &#x20; \<b>Turning Data into Insights. Turning Insights into Decisions. 📊\</b>
-&#x20; \<br>\<br>
+&#x20; \<br/>\<br/>
 &#x20; \<i>Thank you for exploring my IKEA E-Commerce Customer RFM Analytics & Segmentation Project!\</i>
 \</p>
