@@ -1,36 +1,30 @@
+
 # 🛍️ IKEA E-Commerce Customer RFM Analytics & Segmentation
 
-\<!-- ====================================================== -->
+<!-- ====================================================== -->
+<!-- PROJECT BANNER -->
+<!-- Upload project_banner.png inside the Images folder. -->
+<!-- ====================================================== -->
 
-\<!-- PROJECT BANNER -->
+<p align="center">
+  <img src="Images/project_banner.png"
+       width="100%"
+       alt="IKEA E-Commerce Customer Analytics Project Banner"/>
+</p>
 
-\<!-- Upload your banner to the Images folder. -->
+<p align="center">
+  <img src="https://img.shields.io/badge/PROJECT-CUSTOMER_ANALYTICS-0051BA?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/DOMAIN-E--COMMERCE-FFD500?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/STATUS-COMPLETED-2E8B57?style=for-the-badge"/>
+</p>
 
-\<!-- Filename: project_banner.png -->
+<p align="center">
+  <b>End-to-End Data Analytics Project | Excel • MySQL • Python • Power BI</b>
+</p>
 
-\<!-- Path: Images/project_banner.png -->
-
-\<!-- ====================================================== -->
-
-\<p align="center">
-&#x20; \<img src="Images/project_banner.png"
-&#x20;      width="100%"
-&#x20;      alt="IKEA E-Commerce Customer Analytics Project Banner"/>
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/PROJECT-CUSTOMER_ANALYTICS-0051BA?style=for-the-badge](https://img.shields.io/badge/PROJECT-CUSTOMER_ANALYTICS-0051BA?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/DOMAIN-E--COMMERCE-FFD500?style=for-the-badge](https://img.shields.io/badge/DOMAIN-E--COMMERCE-FFD500?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/STATUS-COMPLETED-2E8B57?style=for-the-badge](https://img.shields.io/badge/STATUS-COMPLETED-2E8B57?style=for-the-badge)"/>
-\</p>
-
-\<p align="center">
-&#x20; \<b>An End-to-End Data Analytics Project | Excel • MySQL • Python • Power BI\</b>
-\</p>
-
-\<p align="center">
-&#x20; Transforming raw e-commerce transaction data into meaningful customer insights through data analytics, RFM modeling, and interactive business intelligence dashboards.
-\</p>
+<p align="center">
+  Transforming raw e-commerce transaction data into meaningful customer insights through data analytics, RFM modeling, and interactive business intelligence dashboards.
+</p>
 
 ---
 
@@ -38,19 +32,21 @@
 
 The **IKEA E-Commerce Customer RFM Analytics & Segmentation** project is an end-to-end data analytics project designed to understand customer purchasing behavior, evaluate customer value, and identify different customer segments using historical e-commerce transaction data.
 
-The project applies **RFM (Recency, Frequency, and Monetary) Analysis**, a customer segmentation technique that helps businesses understand how recently customers purchased, how frequently they purchase, and how much they spend.
+The project applies **RFM (Recency, Frequency, and Monetary) Analysis**, a customer segmentation technique that helps businesses understand:
+
+- How recently customers made their purchases.
+- How frequently customers purchase.
+- How much customers spend.
 
 Using Microsoft Excel, MySQL, Python, Canva, and Power BI, raw transactional datasets were collected, integrated, cleaned, analyzed, and transformed into actionable business intelligence.
 
 The final outcome is an interactive Power BI dashboard consisting of three major analytical sections:
 
-- **Business Overview:** Analyzes overall business performance, revenue trends, and customer distribution.
-- **Customer Analysis:** Evaluates customer distribution, segment-wise customer contribution, and customer churn.
-- **RFM Analysis:** Presents RFM scores, customer segmentation, average customer value, and churn trends.
+1. **Business Overview:** Analyzes overall business performance, revenue trends, and customer distribution.
+2. **Customer Analysis:** Evaluates customer distribution, segment-wise customer contribution, and customer churn.
+3. **RFM Analysis:** Presents RFM scores, customer segmentation, average customer value, and churn trends.
 
----
-
-## 🎯 2. Project Objectives
+### 🎯 Project Objectives
 
 - Analyze historical e-commerce transaction data.
 - Combine two separate datasets into a unified database.
@@ -66,37 +62,35 @@ The final outcome is an interactive Power BI dashboard consisting of three major
 
 ---
 
-## 🛠️ 3. Tools & Technologies
+## 🛠️ 2. Tools & Technologies
 
-| Tool            | Purpose                                                                                |
-| --------------- | -------------------------------------------------------------------------------------- |
-| Microsoft Excel | Data collection, exploration, and preliminary analysis                                 |
-| MySQL           | Dataset integration, duplicate removal, date conversion, data cleaning, and validation |
-| Python          | Data preprocessing, RFM calculation, customer scoring, and segmentation                |
-| Pandas          | Data manipulation and customer-level aggregation                                       |
-| NumPy           | Numerical operations                                                                   |
-| Canva           | Custom Power BI dashboard background design                                            |
-| Power BI        | KPI cards, charts, visualizations, and interactive dashboards                          |
-| GitHub          | Project documentation, repository management, and version control                      |
+| Tool | Purpose |
+|---|---|
+| Microsoft Excel | Data collection, exploration, and preliminary analysis |
+| MySQL | Dataset integration, duplicate removal, date conversion, data cleaning, and validation |
+| Python | Data preprocessing, RFM calculation, customer scoring, and segmentation |
+| Pandas | Data manipulation and customer-level aggregation |
+| NumPy | Numerical operations |
+| Canva | Custom Power BI dashboard background design |
+| Power BI | KPI cards, charts, visualizations, and interactive dashboards |
+| GitHub | Project documentation, repository management, and version control |
 
 ### Technology Stack
 
-
-<h3 align="center">Technology Stack</h3>
-
 <p align="center">
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white">
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white">
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </p>
 
 ---
 
-## 🔄 4. Project Workflow
+## 🔄 3. Project Workflow
 
 The project follows a structured end-to-end data analytics pipeline.
 
@@ -124,9 +118,9 @@ flowchart TD
 
 ---
 
-## 💻 5. Project Implementation
+## 💻 4. Project Implementation
 
-### 5.1 Data Collection & Exploration – Microsoft Excel
+### 4.1 Data Collection & Exploration – Microsoft Excel
 
 The project started with collecting and exploring two historical e-commerce transaction datasets.
 
@@ -149,7 +143,7 @@ The datasets contained transaction-level information, including:
 - Performed initial data inspection.
 - Prepared datasets for database integration.
 
-### 5.2 Database Management & Data Cleaning – MySQL
+### 4.2 Database Management & Data Cleaning – MySQL
 
 MySQL was used to integrate both datasets and prepare a structured, consistent dataset for further analysis.
 
@@ -201,17 +195,23 @@ The cleaned data was stored in a new table named `RetailCleaned`.
 
 `CREATE DATABASE`, `CREATE TABLE`, `LOAD DATA INFILE`, `UNION ALL`, `CASE`, `REGEXP`, `STR_TO_DATE()`, `CAST()`, `DECIMAL`, `CTE`, `ROW_NUMBER()`, `REPLACE()`, `DATE_FORMAT()`, and `INTO OUTFILE`.
 
-\<!-- OPTIONAL MYSQL SCREENSHOT -->
+<!-- OPTIONAL MYSQL SCREENSHOT -->
+<!-- Upload a screenshot of your MySQL data cleaning or duplicate removal. -->
+<!-- Filename: mysql_data_cleaning.png -->
+<!-- Location: Images/mysql_data_cleaning.png -->
 
-\<!-- Upload a screenshot of MySQL data cleaning or duplicate removal. -->
+<!--
+<p align="center">
+  <img src="Images/mysql_data_cleaning.png"
+       width="90%"
+       alt="MySQL Data Cleaning"/>
+</p>
+<p align="center">
+  <i>Figure: MySQL Data Cleaning and Database Management</i>
+</p>
+-->
 
-\<!-- Filename: mysql_data_cleaning.png -->
-
-\<!-- Path: Images/mysql_data_cleaning.png -->
-
-\<!-- \<p align="center">   \<img src="Images/mysql_data_cleaning.png"        width="90%"        alt="MySQL Data Cleaning"/> \</p> \<p align="center">   \<i>Figure: MySQL Data Cleaning and Database Management\</i> \</p> -->
-
-### 5.3 RFM Analytics & Customer Segmentation – Python
+### 4.3 RFM Analytics & Customer Segmentation – Python
 
 Python was used to perform customer-level analysis and develop the RFM segmentation model.
 
@@ -226,11 +226,11 @@ Python was used to perform customer-level analysis and develop the RFM segmentat
 
 RFM stands for Recency, Frequency, and Monetary.
 
-| Metric        | Definition                              | Business Meaning                           |
-| ------------- | --------------------------------------- | ------------------------------------------ |
-| Recency (R)   | Days since the customer's last purchase | Measures how recently a customer purchased |
-| Frequency (F) | Number of unique invoices per customer  | Measures customer purchase frequency       |
-| Monetary (M)  | Total purchase value per customer       | Measures customer spending                 |
+| Metric | Definition | Business Meaning |
+|---|---|---|
+| Recency (R) | Days since the customer's last purchase | Measures how recently a customer purchased |
+| Frequency (F) | Number of unique invoices per customer | Measures customer purchase frequency |
+| Monetary (M) | Total purchase value per customer | Measures customer spending |
 
 #### RFM Calculation Methodology
 
@@ -262,14 +262,14 @@ The individual RFM scores were combined to evaluate customer purchasing behavior
 
 Based on the calculated RFM scores, customers were classified into six behavioral segments.
 
-| Customer Segment   | Segmentation Criteria | Description                                               |
-| ------------------ | --------------------- | --------------------------------------------------------- |
-| 🏆 Champions       | R ≥ 4, F ≥ 4, M ≥ 4   | Recent, frequent, and high-spending customers             |
-| 💎 Loyal           | R ≥ 3, F ≥ 3          | Regular customers with strong purchasing engagement       |
-| ⚠️ At Risk         | R ≤ 2, F ≤ 3          | Customers with declining or inactive purchasing behavior  |
-| 🌱 New             | R ≥ 4, F ≤ 2          | Recently acquired or newly active customers               |
-| 🔔 Needs Attention | R = 3, F ≤ 2          | Customers requiring additional engagement                 |
-| 💤 Lost            | Remaining customers   | Customers who do not satisfy the other segment conditions |
+| Customer Segment | Segmentation Criteria | Description |
+|---|---|---|
+| 🏆 Champions | R ≥ 4, F ≥ 4, M ≥ 4 | Recent, frequent, and high-spending customers |
+| 💎 Loyal | R ≥ 3, F ≥ 3 | Regular customers with strong purchasing engagement |
+| ⚠️ At Risk | R ≤ 2, F ≤ 3 | Customers with declining or inactive purchasing behavior |
+| 🌱 New | R ≥ 4, F ≤ 2 | Recently acquired or newly active customers |
+| 🔔 Needs Attention | R = 3, F ≤ 2 | Customers requiring additional engagement |
+| 💤 Lost | Remaining customers | Customers who do not satisfy the other segment conditions |
 
 *Note: These are the rule-based conditions implemented in the Python segmentation function. Monetary score is explicitly used in the Champions condition.*
 
@@ -291,21 +291,26 @@ Customers whose last purchase was more than 90 days before the snapshot date wer
 - Added customer segments and churn indicators.
 - Exported the final analytical dataset into CSV format for Power BI.
 
-\<!-- PYTHON SCREENSHOT -->
+<!-- OPTIONAL PYTHON SCREENSHOT -->
+<!-- Upload a screenshot of your Python notebook showing RFM calculations -->
+<!-- or customer segmentation output. -->
+<!-- Filename: python_rfm_analysis.png -->
+<!-- Location: Images/python_rfm_analysis.png -->
 
-\<!-- Upload a screenshot of your Python notebook showing RFM calculations -->
-
-\<!-- or customer segmentation output. -->
-
-\<!-- Filename: python_rfm_analysis.png -->
-
-\<!-- Path: Images/python_rfm_analysis.png -->
-
-\<!-- \<p align="center">   \<img src="Images/python_rfm_analysis.png"        width="90%"        alt="Python RFM Analysis"/> \</p> \<p align="center">   \<i>Figure: Python RFM Calculation and Customer Segmentation\</i> \</p> -->
+<!--
+<p align="center">
+  <img src="Images/python_rfm_analysis.png"
+       width="90%"
+       alt="Python RFM Analysis"/>
+</p>
+<p align="center">
+  <i>Figure: Python RFM Calculation and Customer Segmentation</i>
+</p>
+-->
 
 ---
 
-## 📊 6. Power BI Dashboard
+## 📊 5. Power BI Dashboard
 
 The final analytical dataset was connected to Power BI to create an interactive business intelligence dashboard.
 
@@ -313,18 +318,18 @@ Canva was used to design customized dashboard backgrounds, while Power BI was us
 
 The report contains three major analytical pages.
 
-### 🏠 6.1 Business Overview Dashboard
+### 🏠 5.1 Business Overview Dashboard
 
 Provides a comprehensive overview of overall business performance.
 
 **Key Performance Indicators:**
 
-| KPI                    | Dashboard Result |
-| ---------------------- | ---------------: |
-| Total Customers        |            5,882 |
-| Total Revenue          |          $20.32M |
-| Average Customer Value |        $3,454.26 |
-| Churned Customers      |              51% |
+| KPI | Dashboard Result |
+|---|---:|
+| Total Customers | 5,882 |
+| Total Revenue | $20.32M |
+| Average Customer Value | $3,454.26 |
+| Churned Customers | 51% |
 
 **Visualizations:**
 
@@ -335,27 +340,25 @@ Provides a comprehensive overview of overall business performance.
 - Yearly Revenue Trends.
 - Customer and revenue performance overview.
 
-\<!-- ====================================================== -->
+<!-- ====================================================== -->
+<!-- DASHBOARD SCREENSHOT 1: BUSINESS OVERVIEW -->
+<!-- Source: Page 2 of your Power BI PDF. -->
+<!-- Export page 2 as PNG. -->
+<!-- Filename: business_overview.png -->
+<!-- Location: Images/business_overview.png -->
+<!-- ====================================================== -->
 
-\<!-- DASHBOARD SCREENSHOT 1: BUSINESS OVERVIEW -->
+<p align="center">
+  <img src="Images/business_overview.png"
+       width="100%"
+       alt="Business Overview Dashboard"/>
+</p>
 
-\<!-- Source: Page 2 of your Power BI PDF. -->
+<p align="center">
+  <i>Figure 1: Business Overview Dashboard – Revenue and Business Performance</i>
+</p>
 
-\<!-- Export page 2 as a PNG image. -->
-
-\<!-- Upload to the Images folder. -->
-
-\<!-- Exact filename: business_overview\.png -->
-
-\<!-- Exact path: Images/business_overview\.png -->
-
-\<!-- ====================================================== -->
-
-\<p align="center">   \<img src="Images/business_overview\.png"        width="100%"        alt="Business Overview Dashboard"/> \</p>
-
-\<p align="center">   \<i>Figure 1: Business Overview Dashboard – Revenue and Business Performance\</i> \</p>
-
-### 👥 6.2 Customer Analysis Dashboard
+### 👥 5.2 Customer Analysis Dashboard
 
 Focuses on customer distribution, customer behavior, and churn analysis.
 
@@ -370,37 +373,35 @@ Focuses on customer distribution, customer behavior, and churn analysis.
 
 **Customer Segment Distribution:**
 
-| Segment         | Total Customers |
-| --------------- | --------------: |
-| At Risk         |           1,992 |
-| Loyal           |           1,416 |
-| Champions       |           1,292 |
-| New             |             442 |
-| Needs Attention |             387 |
-| Lost            |             353 |
-| **Total**       |       **5,882** |
+| Segment | Total Customers |
+|---|---:|
+| At Risk | 1,992 |
+| Loyal | 1,416 |
+| Champions | 1,292 |
+| New | 442 |
+| Needs Attention | 387 |
+| Lost | 353 |
+| **Total** | **5,882** |
 
-\<!-- ====================================================== -->
+<!-- ====================================================== -->
+<!-- DASHBOARD SCREENSHOT 2: CUSTOMER ANALYSIS -->
+<!-- Source: Page 3 of your Power BI PDF. -->
+<!-- Export page 3 as PNG. -->
+<!-- Filename: customer_analysis.png -->
+<!-- Location: Images/customer_analysis.png -->
+<!-- ====================================================== -->
 
-\<!-- DASHBOARD SCREENSHOT 2: CUSTOMER ANALYSIS -->
+<p align="center">
+  <img src="Images/customer_analysis.png"
+       width="100%"
+       alt="Customer Analysis Dashboard"/>
+</p>
 
-\<!-- Source: Page 3 of your Power BI PDF. -->
+<p align="center">
+  <i>Figure 2: Customer Analysis Dashboard – Customer Distribution and Retention</i>
+</p>
 
-\<!-- Export page 3 as a PNG image. -->
-
-\<!-- Upload to the Images folder. -->
-
-\<!-- Exact filename: customer_analysis.png -->
-
-\<!-- Exact path: Images/customer_analysis.png -->
-
-\<!-- ====================================================== -->
-
-\<p align="center">   \<img src="Images/customer_analysis.png"        width="100%"        alt="Customer Analysis Dashboard"/> \</p>
-
-\<p align="center">   \<i>Figure 2: Customer Analysis Dashboard – Customer Distribution and Retention\</i> \</p>
-
-### 📈 6.3 RFM Analysis Dashboard
+### 📈 5.3 RFM Analysis Dashboard
 
 Provides detailed insights into customer RFM scores, segment-wise customer value, and churn trends.
 
@@ -415,25 +416,23 @@ Provides detailed insights into customer RFM scores, segment-wise customer value
 - Quarterly Churn Trends.
 - Yearly Churn Trends.
 
-\<!-- ====================================================== -->
+<!-- ====================================================== -->
+<!-- DASHBOARD SCREENSHOT 3: RFM ANALYSIS -->
+<!-- Source: Page 4 of your Power BI PDF. -->
+<!-- Export page 4 as PNG. -->
+<!-- Filename: rfm_analysis.png -->
+<!-- Location: Images/rfm_analysis.png -->
+<!-- ====================================================== -->
 
-\<!-- DASHBOARD SCREENSHOT 3: RFM ANALYSIS -->
+<p align="center">
+  <img src="Images/rfm_analysis.png"
+       width="100%"
+       alt="RFM Analysis Dashboard"/>
+</p>
 
-\<!-- Source: Page 4 of your Power BI PDF. -->
-
-\<!-- Export page 4 as a PNG image. -->
-
-\<!-- Upload to the Images folder. -->
-
-\<!-- Exact filename: rfm_analysis.png -->
-
-\<!-- Exact path: Images/rfm_analysis.png -->
-
-\<!-- ====================================================== -->
-
-\<p align="center">   \<img src="Images/rfm_analysis.png"        width="100%"        alt="RFM Analysis Dashboard"/> \</p>
-
-\<p align="center">   \<i>Figure 3: RFM Analysis Dashboard – Customer Scores and Segment-wise Value\</i> \</p>
+<p align="center">
+  <i>Figure 3: RFM Analysis Dashboard – Customer Scores and Segment-wise Value</i>
+</p>
 
 ### Interactive Dashboard Features
 
@@ -456,7 +455,7 @@ Users can filter the report to explore business performance and customer behavio
 
 ---
 
-## 💡 7. Key Business Insights
+## 💡 6. Key Business Insights
 
 Based on the dashboard results, several important observations can be made.
 
@@ -486,18 +485,18 @@ At Risk and Needs Attention segments provide opportunities for targeted promotio
 
 ### Business Recommendations
 
-| Customer Segment | Recommended Strategy                                        |
-| ---------------- | ----------------------------------------------------------- |
-| Champions        | VIP rewards, exclusive offers, and premium loyalty benefits |
-| Loyal            | Personalized recommendations and loyalty programs           |
-| New              | Welcome offers and customer onboarding campaigns            |
-| At Risk          | Targeted discounts and personalized re-engagement           |
-| Needs Attention  | Special promotions and feedback campaigns                   |
-| Lost             | Win-back campaigns and attractive comeback offers           |
+| Customer Segment | Recommended Strategy |
+|---|---|
+| Champions | VIP rewards, exclusive offers, and premium loyalty benefits |
+| Loyal | Personalized recommendations and loyalty programs |
+| New | Welcome offers and customer onboarding campaigns |
+| At Risk | Targeted discounts and personalized re-engagement |
+| Needs Attention | Special promotions and feedback campaigns |
+| Lost | Win-back campaigns and attractive comeback offers |
 
 ---
 
-## 📁 8. GitHub Repository Structure
+## 📁 7. GitHub Repository Structure
 
 The project files are organized as follows:
 
@@ -533,7 +532,7 @@ IKEA-Ecommerce-Customer-Analytics-and-RFM-Segmentation/
 
 ---
 
-## 🚀 9. Project Outcomes & Learning
+## 🚀 8. Project Outcomes & Learning
 
 This project provided practical experience in building an end-to-end data analytics solution.
 
@@ -554,7 +553,7 @@ This project provided practical experience in building an end-to-end data analyt
 
 ---
 
-## 🔮 10. Future Enhancements
+## 🔮 9. Future Enhancements
 
 Potential improvements to extend this project:
 
@@ -567,7 +566,7 @@ Potential improvements to extend this project:
 
 ---
 
-## 👨‍💻 11. About the Author
+## 👨‍💻 10. About the Author
 
 **Arunabha Gain**
 
@@ -575,9 +574,14 @@ Aspiring Data Analyst | Business Intelligence Enthusiast
 
 Interested in transforming raw data into meaningful business insights through data analytics, SQL, Python, and data visualization.
 
-
-
-
+<p>
+  <a href="https://github.com/Arunabha-Gain">
+    <img src="https://img.shields.io/badge/GitHub-Arunabha--Gain-181717?style=for-the-badge&logo=github"/>
+  </a>
+  <a href="https://linkedin.com/in/arunabha-gain">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+  </a>
+</p>
 
 ---
 
@@ -587,8 +591,8 @@ If you find this project interesting or useful, please consider giving this repo
 
 Your feedback and suggestions are always welcome!
 
-\<p align="center">
-&#x20; \<b>Turning Data into Insights. Turning Insights into Decisions. 📊\</b>
-&#x20; \<br/>\<br/>
-&#x20; \<i>Thank you for exploring my IKEA E-Commerce Customer RFM Analytics & Segmentation Project!\</i>
-\</p>
+<p align="center">
+  <b>Turning Data into Insights. Turning Insights into Decisions. 📊</b>
+  <br/><br/>
+  <i>Thank you for exploring my IKEA E-Commerce Customer RFM Analytics & Segmentation Project!</i>
+</p>
