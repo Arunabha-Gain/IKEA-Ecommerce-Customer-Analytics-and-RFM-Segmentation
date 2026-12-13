@@ -195,21 +195,7 @@ The cleaned data was stored in a new table named `RetailCleaned`.
 
 `CREATE DATABASE`, `CREATE TABLE`, `LOAD DATA INFILE`, `UNION ALL`, `CASE`, `REGEXP`, `STR_TO_DATE()`, `CAST()`, `DECIMAL`, `CTE`, `ROW_NUMBER()`, `REPLACE()`, `DATE_FORMAT()`, and `INTO OUTFILE`.
 
-<!-- OPTIONAL MYSQL SCREENSHOT -->
-<!-- Upload a screenshot of your MySQL data cleaning or duplicate removal. -->
-<!-- Filename: mysql_data_cleaning.png -->
-<!-- Location: Images/mysql_data_cleaning.png -->
 
-<!--
-<p align="center">
-  <img src="Images/mysql_data_cleaning.png"
-       width="90%"
-       alt="MySQL Data Cleaning"/>
-</p>
-<p align="center">
-  <i>Figure: MySQL Data Cleaning and Database Management</i>
-</p>
--->
 
 ### 4.3 RFM Analytics & Customer Segmentation – Python
 
@@ -291,24 +277,8 @@ Customers whose last purchase was more than 90 days before the snapshot date wer
 - Added customer segments and churn indicators.
 - Exported the final analytical dataset into CSV format for Power BI.
 
-<!-- OPTIONAL PYTHON SCREENSHOT -->
-<!-- Upload a screenshot of your Python notebook showing RFM calculations -->
-<!-- or customer segmentation output. -->
-<!-- Filename: python_rfm_analysis.png -->
-<!-- Location: Images/python_rfm_analysis.png -->
 
-<!--
-<p align="center">
-  <img src="Images/python_rfm_analysis.png"
-       width="90%"
-       alt="Python RFM Analysis"/>
-</p>
-<p align="center">
-  <i>Figure: Python RFM Calculation and Customer Segmentation</i>
-</p>
--->
 
----
 
 ## 📊 5. Power BI Dashboard
 
@@ -340,16 +310,9 @@ Provides a comprehensive overview of overall business performance.
 - Yearly Revenue Trends.
 - Customer and revenue performance overview.
 
-<!-- ====================================================== -->
-<!-- DASHBOARD SCREENSHOT 1: BUSINESS OVERVIEW -->
-<!-- Source: Page 2 of your Power BI PDF. -->
-<!-- Export page 2 as PNG. -->
-<!-- Filename: business_overview.png -->
-<!-- Location: Images/business_overview.png -->
-<!-- ====================================================== -->
 
 <p align="center">
-  <img src="Images/business_overview.png"
+  <img src="Images/dashboard_page2.jpg"
        width="100%"
        alt="Business Overview Dashboard"/>
 </p>
@@ -392,7 +355,7 @@ Focuses on customer distribution, customer behavior, and churn analysis.
 <!-- ====================================================== -->
 
 <p align="center">
-  <img src="Images/customer_analysis.png"
+  <img src="Images/dashboard_page3.jpg"
        width="100%"
        alt="Customer Analysis Dashboard"/>
 </p>
@@ -416,16 +379,9 @@ Provides detailed insights into customer RFM scores, segment-wise customer value
 - Quarterly Churn Trends.
 - Yearly Churn Trends.
 
-<!-- ====================================================== -->
-<!-- DASHBOARD SCREENSHOT 3: RFM ANALYSIS -->
-<!-- Source: Page 4 of your Power BI PDF. -->
-<!-- Export page 4 as PNG. -->
-<!-- Filename: rfm_analysis.png -->
-<!-- Location: Images/rfm_analysis.png -->
-<!-- ====================================================== -->
 
 <p align="center">
-  <img src="Images/rfm_analysis.png"
+  <img src="Images/dashboard_page4.jpg"
        width="100%"
        alt="RFM Analysis Dashboard"/>
 </p>
@@ -512,12 +468,7 @@ IKEA-Ecommerce-Customer-Analytics-and-RFM-Segmentation/
 │   └── Processed / Cleaned Datasets
 │
 ├── Images/
-│   ├── project_banner.png
-│   ├── business_overview.png
-│   ├── customer_analysis.png
-│   ├── rfm_analysis.png
-│   ├── python_rfm_analysis.png
-│   └── mysql_data_cleaning.png
+│ 
 │
 ├── ecommerce analysis Dashboard.pbix
 │
