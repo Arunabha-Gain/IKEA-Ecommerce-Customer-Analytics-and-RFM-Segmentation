@@ -173,17 +173,7 @@ The cleaned data was stored in a new table named `RetailCleaned`.
 
 `CREATE DATABASE`, `CREATE TABLE`, `LOAD DATA INFILE`, `UNION ALL`, `CASE`, `REGEXP`, `STR_TO_DATE()`, `CAST()`, `DECIMAL`, `CTE`, `ROW_NUMBER()`, `REPLACE()`, `DATE_FORMAT()`, and `INTO OUTFILE`.
 
-\<!-- 📸 OPTIONAL SCREENSHOT: MySQL DATA CLEANING -->
 
-\<!-- If you want to demonstrate your SQL work, add a screenshot showing -->
-
-\<!-- the combined table, duplicate removal, or cleaned table results. -->
-
-\<!-- Save it as: images/mysql_data_cleaning.png -->
-
-\<!-- Display it by uncommenting the following line: -->
-
-\<!-- ![MySQL Data Cleaning]\(images/mysql_data_cleaning.png) -->
 
 ### 3. RFM Analytics & Customer Segmentation – Python
 
@@ -262,17 +252,6 @@ Customers whose last purchase was more than 90 days before the snapshot date wer
 - Added customer segments and churn indicators.
 - Exported the final analytical dataset into CSV format for Power BI.
 
-\<!-- 📸 OPTIONAL SCREENSHOT: PYTHON RFM ANALYSIS -->
-
-\<!-- Add a screenshot of your Python notebook or segmentation output here. -->
-
-\<!-- Save it as: images/python_rfm_analysis.png -->
-
-\<!-- Display it by uncommenting the following line: -->
-
-\<!-- ![Python RFM Analysis]\(images/python_rfm_analysis.png) -->
-
----
 
 ## 📊 Power BI Dashboard
 
@@ -322,9 +301,13 @@ Provides a comprehensive overview of overall business performance.
 
 \<!-- ====================================================== -->
 
-\<p align="center">
-&#x20; \<img src="images/business_overview\.png" width="100%" alt="IKEA Business Overview Power BI Dashboard"/>
-\</p>
+<p align="center">
+  <img src="" width="100%" alt="Business Overview Dashboard">
+</p>
+
+<p align="center">
+  <i>Figure 1: Business Overview Dashboard</i>
+</p>
 
 \<p align="center">
 &#x20; \<i>Figure 1: Business Overview Dashboard – Revenue and Business Performance\</i>
