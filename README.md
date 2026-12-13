@@ -14,7 +14,7 @@
 
 \<!-- ====================================================== -->
 
-\<p align="center">   \<img src="images/project_banner.png" width="100%" alt="IKEA E-Commerce Customer Analytics Project Banner"/> \</p>
+\<p align="center">   \<img src="Images/project_banner.png" width="100%" alt="IKEA E-Commerce Customer Analytics Project Banner"/> \</p>
 
 \<p align="center">   \<img src="[https://img.shields.io/badge/PROJECT-CUSTOMER%20ANALYTICS-0051BA?style=for-the-badge](https://img.shields.io/badge/PROJECT-CUSTOMER%20ANALYTICS-0051BA?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/DOMAIN-E--COMMERCE-FFD500?style=for-the-badge](https://img.shields.io/badge/DOMAIN-E--COMMERCE-FFD500?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/STATUS-COMPLETED-2E8B57?style=for-the-badge](https://img.shields.io/badge/STATUS-COMPLETED-2E8B57?style=for-the-badge)"/> \</p>
 
