@@ -1,30 +1,10 @@
 # 🛍️ IKEA E-Commerce Customer RFM Analytics & Segmentation
 
-\<!-- ====================================================== -->
 
-\<!-- 📸 IMAGE 1: PROJECT BANNER -->
-
-\<!-- Create a folder named "images" in your repository root. -->
-
-\<!-- Add your project banner image inside that folder. -->
-
-\<!-- Recommended filename: project_banner.png -->
-
-\<!-- Recommended size: 1200 x 300 pixels -->
-
-\<!-- ====================================================== -->
 
 \<p align="center">   \<img src="Images/project_banner.png" width="100%" alt="IKEA E-Commerce Customer Analytics Project Banner"/> \</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/PROJECT-CUSTOMER%20ANALYTICS-0051BA?style=for-the-badge](https://img.shields.io/badge/PROJECT-CUSTOMER%20ANALYTICS-0051BA?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/DOMAIN-E--COMMERCE-FFD500?style=for-the-badge](https://img.shields.io/badge/DOMAIN-E--COMMERCE-FFD500?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/STATUS-COMPLETED-2E8B57?style=for-the-badge](https://img.shields.io/badge/STATUS-COMPLETED-2E8B57?style=for-the-badge)"/> \</p>
 
-\<p align="center">
-&#x20; \<b>An End-to-End Data Analytics Project | Excel • MySQL • Python • Power BI\</b>
-\</p>
-
-\<p align="center">
-&#x20; Transforming raw e-commerce transaction data into meaningful customer insights through data analytics, RFM modeling, and interactive business intelligence dashboards.
-\</p>
 
 ---
 
