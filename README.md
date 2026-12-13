@@ -302,7 +302,7 @@ Provides a comprehensive overview of overall business performance.
 \<!-- ====================================================== -->
 
 <p align="center">
-  <img src="" width="100%" alt="Business Overview Dashboard">
+  <img src="Images/dashboard_page2.jpg" width="100%" alt="Business Overview Dashboard">
 </p>
 
 <p align="center">
