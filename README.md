@@ -2,7 +2,11 @@
 
 
 
-\<p align="center">   \<img src="Images/project_banner.png" width="100%" alt="IKEA E-Commerce Customer Analytics Project Banner"/> \</p>
+<p align="center">
+  <img src="Images/project_banner.png"
+       width="100%"
+       alt="IKEA E-Commerce Customer Analytics Project Banner"/>
+</p>
 
 
 
